@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Betty Koffi | Portfolio</title>
+  <title>Eyssiba Koffi | Portfolio</title>
   <style>
     body {
       font-family: Arial, sans-serif;
       margin: 0;
       line-height: 1.6;
-      color: #222;
-      background: #f8f9fb;
+      color: #222222;
+      background: #f5e3c8;
     }
     header, section, footer {
       max-width: 900px;
@@ -20,16 +20,48 @@
     header {
       padding-top: 80px;
     }
+    h1{
+      font-family: Avantgarde, TeX Gyre Adventor, URW Gothic L, sans-serif;
+      font-weight: 900;
+      font-variant: small-caps;
+      font-stretch: expanded;
+      color:#c57df5;
+    }
+    h2{
+      color:#e991f5;
+    }
     h1, h2 {
       margin-bottom: 10px;
     }
     .card {
-      background: white;
+      background: rgb(191, 203, 238);
       padding: 20px;
       border-radius: 12px;
       margin-top: 20px;
       box-shadow: 0 4px 12px rgba(0,0,0,0.06);
     }
+    .project-menu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.project-button {
+  padding: 12px 20px;
+  background: #0066cc;
+  color: white;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
+}
+
+.project-button:hover {
+  background: #004999;
+}
     a {
       color: #0066cc;
       text-decoration: none;
@@ -38,22 +70,37 @@
 </head>
 <body>
   <header>
-    <h1>Eyssiba Koffi</h1>
-    <p>Biomedical engineer interested in tissue engineering and bioprocessing.</p>
+    <h1>Hey there, I'm Eyssiba Koffi!</h1>
+    <p>Biomedical Engineer interested in tissue engineering, bioprocessing and process engineering.</p>
   </header>
 
   <section>
-    <h2>About</h2>
+    <h2>About me!</h2>
     <div class="card">
-      <p>Add your bio here.</p>
+      <p> I hold an MEng in Biomedical Engineering (Biomanufacturing) and a BSc in Cell and Molecular Biology, driven by a long-standing interest in health and patient care.
+
+<<p>My path wasn’t linear. I initially set out to pursue medicine, but during my final years of study, I realized that the clinical route didn’t align with the kind of lifestyle I was seeking. What never changed, however, was my desire to contribute meaningfully to healthcare.
+
+That realization (and curiousity) led me to biomedical engineering, where I found the perfect intersection of science, innovation, and patient impact.</p>
+
+<p>Throughout my degree, I developed a strong foundation in biomanufacturing and biological systems and  I quickly realized there was even more I wanted to explore. Today, I’m actively expanding my engineering skill set beyond the classroom, from computational tools to design and process optimization.</p>
+
+<p>I believe that meaningful innovation in healthcare requires both depth and versatility. I’m committed to becoming a well-rounded engineer capable of translating ideas into real-world solutions that improve patient outcomes.
+ </p>
     </div>
   </section>
 
   <section>
-    <h2>Projects</h2>
-    <div class="card">
-      <p>Add your projects here.</p>
+     <h2>Projects</h2>
+
+  <div class="card">
+
+    <div class="project-menu">
+      <a href="python.html" class="project-button">Python </a>
+      <a href="2Dcad.html" class="project-button">2D CAD</a>
+      <a href="3Dcad.html" class="project-button">3D CAD</a>
     </div>
+  </div>
   </section>
 
   <section>
@@ -65,6 +112,7 @@
 
   <footer>
     <p>© 2026 Betty Koffi</p>
+    <p>last update: 4/9/2026 </p>
   </footer>
 </body>
 </html>
